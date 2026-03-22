@@ -1,2 +1,4 @@
 [datalad "dataset"]
 	id = f59d7dd0-be9b-49d5-94d4-5f44fc63d077
+[annex "security"]
+	allowed-http-addresses = all
